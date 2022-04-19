@@ -17,7 +17,7 @@ Voor deze opdracht ben ik niet gaan schetsen. Ik ben op dit ontwerp gekomen door
 
 ## ⚒️ Bouwen 
 
-
+Ik vond het vrij lastig om alle functies van het formulier werkend te maken. Daarom ben ik gaan focussen op het begrijpen van 1 functie, namelijk de PAtCH functie. Met deze functie kan ik de data aanpassen van de members in de API.
  
  
 
